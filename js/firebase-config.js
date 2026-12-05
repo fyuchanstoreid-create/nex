@@ -1,9 +1,0 @@
-export const firebaseConfig = {
-  apiKey: "AIzaSyDxPsQio4A9LF7bCv5nWj10Et8_ekAsqis",
-  authDomain: "nextools-pro-three.vercel.app",
-  databaseURL: "https://faizcraftmc-acc42-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "faizcraftmc-acc42",
-  storageBucket: "faizcraftmc-acc42.firebasestorage.app",
-  messagingSenderId: "486094594414",
-  appId: "1:486094594414:web:181b2d433a4fb9759be17f"
-};
